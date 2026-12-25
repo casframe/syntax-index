@@ -2,7 +2,7 @@
 
 [Syntax Index / 総合目次](README.md) · [Glossary / 用語辞典](GLOSSARY.md) · [Syntax Map / 構文関連図](SYNTAX_MAP.md) · [Duplicate Review / 重複確認](DUPLICATE_REVIEW.md)
 
-**Snapshot: 2026-12-26 / v0.1**
+**Snapshot: 2026-12-26 / v0.1（同日、承認済みのQAI-integrationのファイル名を反映）**
 
 公開20リポジトリのデフォルトブランチに存在した229ファイルを棚卸しし、実際のパスと拡張子を変えずに案内します。別ブランチ8件（延べ107ファイル）は下部に記録します。非公開リポジトリは対象外です。この索引と重複確認書（新規2件）の追加前の件数です。
 
@@ -421,7 +421,7 @@ Branch: `main`
 **文書・記録 / Documents & notes**
 
 - [24.md](https://github.com/casframe/QAI-integration/blob/main/24.md)
-- [ADAMOS.md](https://github.com/casframe/QAI-integration/blob/main/ADAMOS.md)
+- [adamOS-lineage-explanation.md](https://github.com/casframe/QAI-integration/blob/main/adamOS-lineage-explanation.md)
 - [ALGMOR3YX24-89.md](https://github.com/casframe/QAI-integration/blob/main/ALGMOR3YX24-89.md) — [D2](DUPLICATE_REVIEW.md)
 - [Grey Paper v0.1.md](https://github.com/casframe/QAI-integration/blob/main/Grey%20Paper%20v0.1.md)
 - [GreySight v0.2.md](https://github.com/casframe/QAI-integration/blob/main/GreySight%20v0.2.md)
