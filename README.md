@@ -16,6 +16,11 @@ An index of evolving syntax, conceptual models, creative works and experimental 
 - [独自用語辞典 / Glossary](GLOSSARY.md) — 出典付き用語索引・名称や定義の差異
 - [構文関連図 / Syntax Map](SYNTAX_MAP.md) — モデル間の関係と原資料への参照
 
+## ファイル構成・重複 / File structure & duplicates
+
+- [ファイル総合索引 / File Index](FILE_INDEX.md) — 現在のパス・形式・ブランチを維持した一覧
+- [重複・構成確認 / Duplicate Review](DUPLICATE_REVIEW.md) — 同一内容、類似文書、命名の確認と整理候補
+
 ## 公開構文 / Public repositories
 
 ### 基幹構文 / Core Syntax
