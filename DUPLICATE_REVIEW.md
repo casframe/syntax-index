@@ -94,7 +94,7 @@
 | [英語版](https://github.com/casframe/timeline/blob/main/From%20King%20Solomon%20to%20Christianity.yaml) · [日本語版](https://github.com/casframe/timeline/blob/main/%E3%82%BD%E3%83%AD%E3%83%A2%E3%83%B3%E7%8E%8B%E3%81%8B%E3%82%89%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E3%81%BE%E3%81%A7.yaml) | 言語版として保存。完全一致の翻訳関係は未検証。 |
 | [collapseOSのdom構造](https://github.com/casframe/collapseOS/blob/Japanese_version/terms/dom_structure.md) · [地理側のdom構造](https://github.com/casframe/collapse-cartography/blob/main/Edom/terms/dom_structure.md) | 同じ接尾語考察を含むが後半に異なる記述あり。保存。 |
 | [collapseOS/babel.md](https://github.com/casframe/collapseOS/blob/Japanese_version/babel.md) · [timeline/Babel.md](https://github.com/casframe/timeline/blob/main/Babel.md) | ファイル名が似るが、前者は文明史と惑星OSのタイムラインで別文書。保存。 |
-| [ADAMOS.md](https://github.com/casframe/QAI-integration/blob/main/ADAMOS.md) · [adamOS.md](https://github.com/casframe/QAI-integration/blob/main/adamOS.md) | 解説と構造図で内容が異なる。大文字小文字を区別しないファイルシステムで名前が衝突する可能性あり。改名候補は解説側を `adamOS-lineage-explanation.md` とする案。現時点では両方保持。 |
+| [adamOS-lineage-explanation.md](https://github.com/casframe/QAI-integration/blob/main/adamOS-lineage-explanation.md) · [adamOS.md](https://github.com/casframe/QAI-integration/blob/main/adamOS.md) | 解説と構造図で内容が異なる。大文字小文字を区別しないファイルシステムで名前が衝突する可能性あり。解説側の旧名 `ADAMOS.md` は作者の承認により `adamOS-lineage-explanation.md` に改名済み（本文同一）。図側は変更せず、両方保持。 |
 | [Top Level Map v1.0](https://github.com/casframe/rabbit-turkey-project/blob/main/Universal%20Persona%20OS%20%E2%80%93%20Top%20Level%20Map%EF%BC%88v1.0%EF%BC%89.md) · [Final Architecture v1.1](https://github.com/casframe/rabbit-turkey-project/blob/main/Universal%20Persona%20OS%20%E2%80%93%20Final%20Architecture%20%28v1.1%29.md) · [Minimal Core Rev.2](https://github.com/casframe/rabbit-turkey-project/blob/main/Universal%20Persona%20OS%20%E2%80%94%20Minimal%20Core%20Specification%20%28Rev.2%29.md) | 異なる版および構造記述。原資料を保持。 |
 | [Cocott Project .md](https://github.com/casframe/zpe-design/blob/main/Cocott%20Project%20.md) · [coccot.md](https://github.com/casframe/zpe-design/blob/main/coccot.md) | Cocottの異なる設計記述。名前が似ても同一文書ではない。保存。 |
 
@@ -116,7 +116,7 @@
 
 ## 5. 確認待ち / Approval queue
 
-現時点では索引と参照情報のみを追加し、既存ファイルの移動・削除・統合・変換は一切行わない。
+索引と参照情報を追加し、承認済みの解説ファイル1件の改名のみ実施した。その他の既存ファイルの移動・削除・統合・変換は行わない。
 
 | ID | 承認事項 | 推奨 |
 |---|---|---|
@@ -124,7 +124,7 @@
 | D2・D3 | 異なる拡張子の同一内容を残すか | 独自形式のまま保持 |
 | N2 | 日付付き文書を代表ファイルにするか | 両方保持・代表候補明記 |
 | N3・N4 | 意味や役割が異なる類似ファイル | 変更不要 |
-| Naming | ADAMOS.md / adamOS.md の名前衝突を解消するか | 必要なら解説側のみ改名、事前承認 |
+| Naming | 旧 `ADAMOS.md` と `adamOS.md` の名前衝突 | **承認済み・解決済み** — 解説側のみ改名、本文維持 |
 | Structure | 既存ファイルを新しいフォルダに移すか | 現在の構造を維持し索引で分類 |
 
 廃止ファイルを削除して一本化する場合は、対象、残す版、リンク修正、元のファイルをGit履歴または別の場所から参照する方法を先に提示し、作者承認後に実施する。
