@@ -21,6 +21,10 @@ An index of evolving syntax, conceptual models, creative works and experimental 
 - [ファイル総合索引 / File Index](FILE_INDEX.md) — 現在のパス・形式・ブランチを維持した一覧
 - [重複・構成確認 / Duplicate Review](DUPLICATE_REVIEW.md) — 同一内容、類似文書、命名の確認と整理候補
 
+## Issue構文索引 / Issue archive
+
+- [Issue構文発掘・索引 / Issue Index](ISSUE_INDEX.md) — 未収録・関連構文の候補、公開Issue・コメントへの参照
+
 ## 公開構文 / Public repositories
 
 ### 基幹構文 / Core Syntax
